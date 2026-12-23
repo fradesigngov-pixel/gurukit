@@ -1,27 +1,299 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beranda | GuruKit</title><meta name="description" content="Beranda aplikasi GuruKit oleh Fradesign.">
-<style>
-:root{--bg:#f6f8fb;--card:#fff;--ink:#17212b;--mute:#5a6775;--line:#dfe5ec;--brand:#1f4fbf;--accent:#e0a526}
-@media(prefers-color-scheme:dark){:root{--bg:#10151b;--card:#18202a;--ink:#e8edf3;--mute:#9aa7b5;--line:#2a3542;--brand:#7aa2ff;--accent:#e0a526}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{border-bottom:1px solid var(--line);background:var(--card)}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}.logo b{color:var(--accent)}
-nav a{color:var(--brand);text-decoration:none;margin-left:14px;font-size:15px}nav a:hover{text-decoration:underline}
-main{padding:28px 16px 48px}
-.card{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 20px}
-h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:28px 0 8px}
-p{margin:0 0 12px}.meta{color:var(--mute);font-size:14px;margin-bottom:18px}
-table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:15px}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:rgba(127,127,127,.1)}
-a{color:var(--brand)}footer{color:var(--mute);font-size:13px;text-align:center;padding:0 16px 32px}
-.links{display:grid;gap:12px;margin-top:18px}.links a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:600}
-@media(min-width:620px){.card{padding:32px}.links{grid-template-columns:1fr 1fr}}
-</style></head><body>
-<header><div class="wrap"><a class="logo" href="./">Guru<b>Kit</b></a><nav><a href="privasi.html">Kebijakan Privasi</a><a href="syarat.html">Syarat Layanan</a></nav></div></header>
-<main><div class="card"><h1>GuruKit</h1><p class="meta">Your Digital Teaching Toolkit &middot; Fradesign</p><p>GuruKit membantu guru SD sampai SMK mengelola kelas, absensi, penilaian, jurnal mengajar, dan laporan. Data tersimpan di akun Google Anda sendiri.</p>
-<div class="links"><a href="privasi.html">Kebijakan Privasi</a><a href="syarat.html">Syarat dan Ketentuan Layanan</a></div><p style="margin-top:18px">Kontak: <a href="mailto:fradesign.gov@gmail.com">fradesign.gov@gmail.com</a></p></div></main>
-<footer>&copy; 2026 Fradesign &middot; <a href="mailto:fradesign.gov@gmail.com">fradesign.gov@gmail.com</a></footer></body></html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="FraDesign GuruKit adalah perangkat digital untuk membantu guru mengelola data siswa, kelas, absensi, jurnal mengajar, penilaian, dan laporan akademik.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FraDesign GuruKit — Your Digital Teaching Toolkit">
+  <meta property="og:description" content="Solusi digital untuk membantu guru mengelola administrasi dan pembelajaran.">
+  <link rel="canonical" href="https://fradesign.web.id/">
+  <title>FraDesign GuruKit — Your Digital Teaching Toolkit</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f5f7fb;
+      --surface: #ffffff;
+      --ink: #172033;
+      --muted: #687386;
+      --line: #e4e9f1;
+      --blue: #2455a6;
+      --blue-dark: #1c4387;
+      --gold: #d7a62b;
+      --soft-blue: #f3f7ff;
+      --shadow: 0 18px 48px rgba(28, 48, 82, .07);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--blue-dark); text-decoration: underline; }
+    a:focus-visible { outline: 3px solid rgba(36, 85, 166, .35); outline-offset: 3px; border-radius: 5px; }
+
+    .site-header {
+      background: rgba(255, 255, 255, .96);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      width: min(1120px, calc(100% - 40px));
+      min-height: 76px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      color: var(--ink);
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -.9px;
+      white-space: nowrap;
+    }
+    .brand span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { font-size: 15px; font-weight: 600; }
+
+    main {
+      width: min(1040px, calc(100% - 40px));
+      margin: 54px auto 70px;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(30px, 6vw, 62px);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 17px;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 22px;
+      height: 2px;
+      background: var(--gold);
+      content: "";
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(36px, 6vw, 55px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+    }
+    h1 .gold { color: var(--gold); }
+    .tagline {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: clamp(16px, 2.3vw, 19px);
+      font-weight: 550;
+    }
+    .intro {
+      max-width: 780px;
+      margin: 28px 0 0;
+      color: #354155;
+      font-size: clamp(17px, 2.2vw, 19px);
+      line-height: 1.8;
+    }
+    .section-heading {
+      margin: 42px 0 17px;
+      font-size: 17px;
+      font-weight: 750;
+      letter-spacing: -.2px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .feature {
+      min-height: 132px;
+      padding: 19px;
+      background: #fbfcfe;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    .feature-icon {
+      display: inline-grid;
+      width: 35px;
+      height: 35px;
+      place-items: center;
+      margin-bottom: 11px;
+      color: var(--blue);
+      background: var(--soft-blue);
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .feature h3 { margin: 0 0 4px; font-size: 15px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .data-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-top: 25px;
+      padding: 17px 19px;
+      color: #46536a;
+      background: #f7f9fc;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      font-size: 14px;
+    }
+    .data-note strong { color: var(--ink); }
+    .legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 27px;
+    }
+    .legal-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 17px;
+      border: 1px solid #dce4f0;
+      border-radius: 10px;
+      background: white;
+      font-size: 14px;
+      font-weight: 650;
+    }
+    .contact {
+      margin: 26px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .contact a { font-weight: 650; }
+
+    .site-footer {
+      padding: 0 20px 35px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+    .footer-links { margin-top: 8px; display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; }
+
+    @media (max-width: 760px) {
+      .header-inner { width: min(100% - 32px, 1120px); min-height: 68px; gap: 14px; }
+      .brand { font-size: 22px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 12px; }
+      main { width: min(100% - 32px, 1040px); margin: 28px auto 48px; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero { border-radius: 16px; }
+    }
+    @media (max-width: 460px) {
+      .header-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; }
+      .nav-links { width: 100%; justify-content: flex-start; flex-wrap: wrap; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .feature { min-height: auto; }
+      .legal-links { flex-direction: column; }
+      .legal-link { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://fradesign.web.id/" aria-label="FraDesign GuruKit - Beranda">
+        FraDesign <span>GuruKit</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="/privasi.html">Kebijakan Privasi</a>
+        <a href="/syarat.html">Syarat dan Ketentuan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Official product website · FraDesign</p>
+      <h1 id="page-title">FraDesign <span class="gold">GuruKit</span></h1>
+      <p class="tagline">Your Digital Teaching Toolkit</p>
+
+      <p class="intro">
+        FraDesign GuruKit adalah perangkat digital untuk membantu guru SD hingga SMK
+        mengelola administrasi dan kegiatan pembelajaran, mulai dari data siswa, kelas,
+        absensi, jurnal mengajar, penilaian, hingga laporan akademik.
+      </p>
+
+      <h2 class="section-heading">Fitur utama</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">01</span>
+          <h3>Data Siswa dan Kelas</h3>
+          <p>Mengelola informasi siswa dan pengelompokan kelas.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">02</span>
+          <h3>Absensi</h3>
+          <p>Mencatat dan memantau kehadiran peserta didik.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">03</span>
+          <h3>Jurnal Mengajar</h3>
+          <p>Mendokumentasikan kegiatan dan pelaksanaan pembelajaran.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">04</span>
+          <h3>Penilaian</h3>
+          <p>Membantu pencatatan hasil penilaian pembelajaran.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">05</span>
+          <h3>Laporan Akademik</h3>
+          <p>Menyajikan rekapitulasi administrasi dan hasil pembelajaran.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">06</span>
+          <h3>Terintegrasi dengan Google</h3>
+          <p>Menggunakan layanan Google sesuai izin yang diberikan pengguna.</p>
+        </article>
+      </div>
+
+      <div class="data-note">
+        <span aria-hidden="true">ⓘ</span>
+        <div><strong>Pengelolaan data.</strong> Data pembelajaran disimpan pada akun Google pengguna sesuai mekanisme dan izin yang dijelaskan dalam Kebijakan Privasi.</div>
+      </div>
+
+      <div class="legal-links" aria-label="Dokumen layanan">
+        <a class="legal-link" href="/privasi.html">Baca Kebijakan Privasi</a>
+        <a class="legal-link" href="/syarat.html">Baca Syarat dan Ketentuan</a>
+      </div>
+
+      <p class="contact">Kontak pengembang: <a href="mailto:fradesign.gov@gmail.com">fradesign.gov@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 FraDesign. Hak cipta dilindungi.</div>
+    <div class="footer-links">
+      <a href="/privasi.html">Kebijakan Privasi</a>
+      <a href="/syarat.html">Syarat dan Ketentuan</a>
+      <a href="mailto:fradesign.gov@gmail.com">Hubungi FraDesign</a>
+    </div>
+  </footer>
+</body>
+</html>
